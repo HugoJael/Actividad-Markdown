@@ -2,6 +2,8 @@
 **Nombre:** Hugo Jael Jarquin Cruz
 **Matrícula:** zs24006901
 
+**(COPIA DEL ARCHIVO .md)**
+
 ## 1. Metodología
 Para realizar esta actividad, seguí los siguientes pasos:
 1. Creación de una carpeta local llamada `Markdown`.
